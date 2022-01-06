@@ -1,10 +1,10 @@
 The game is displayed on a directed graph and has 16 levels (0-15). Each level has a different number of agents and Pokémons.
 
-The Algorithms We Used:
+### The Algorithms We Used:
 
 Dijkstra
 
-Each Pokémon has:
+### Each Pokémon has:
 
 value - the value of the Pokémon
 
