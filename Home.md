@@ -5,10 +5,10 @@ The wiki will have pictures and videos of the game as well as detailed explanati
 
 
 ```
-├──Ex4_Server_v0.0.jar
-└──requirements.txt
-└──data
-└──UML.puml
+├──Ex4_Server_v0.0.jar - the jar that contains the server we communicate with
+└──requirements.txt 
+└──data - the directory that contains the graphs
+└──UML.puml - UML
 └──src
     └──client.py
     └──GraphNode.py
@@ -27,7 +27,7 @@ The wiki will have pictures and videos of the game as well as detailed explanati
     └──GameUI.py
     └──agent.py
 └──README.md
-└──misc
+└──misc - pictures and misc
 
 
 ```
