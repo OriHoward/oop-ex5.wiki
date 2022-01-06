@@ -12,7 +12,7 @@ type - the type of the Pokémon indicates the direction of the edge the Pokemon 
 
 position - the position of the Pokémon on the graph
 
-Each agent has:
+### Each agent has:
 
 id - the id of the agent
 
@@ -24,6 +24,6 @@ dest - the destination of the agent. If the next destination has not been assign
 
 position - represents the current position of the agent
 
-The Main Objectives of the Game:
+### The Main Objectives of the Game:
 
 The goal is to navigate the agents in the directed graph in the fastest way to catch as many Pokémons as they can.
