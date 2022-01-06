@@ -12,7 +12,7 @@ type - the type of the Pokémon indicates the direction of the edge the Pokemon 
 
 position - the position of the Pokémon on the graph
 
-### Each agent has:
+### Each Agent has:
 
 id - the id of the agent
 
