@@ -1,3 +1,3 @@
 The 2 pokemon icons that we use are mew and bulbasaur and they get bigger according to their score.
 
-<img src="https://github.com/OriHoward/oop-ex5/blob/main/misc/Size_per_value.png" width="530" height="510">
+<img src="https://github.com/OriHoward/oop-ex5/blob/main/misc/Size_per_value.png" width="700" height="510">
