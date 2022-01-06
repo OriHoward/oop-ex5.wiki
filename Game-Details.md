@@ -1,5 +1,4 @@
-In this assignment we were asked to create a Pokémon game. The game is displayed on a directed graph and has 16 levels ( 0-15).
-Each level has a different number of agents and Pokémons.
+The game is displayed on a directed graph and has 16 levels (0-15). Each level has a different number of agents and Pokémons.
 
 The Algorithms We Used:
 
